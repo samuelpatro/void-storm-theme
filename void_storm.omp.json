@@ -136,7 +136,7 @@
         {
           "foreground": "#6c7086",
           "style": "plain",
-          "template": "▶ ",
+          "template": "▶",
           "type": "text"
         }
       ],
@@ -150,7 +150,7 @@
   },
   "transient_prompt": {
     "background": "transparent",
-    "foreground": "#6c7086",
+    "foreground": "#7f849c",
     "template": "> "
   },
   "final_space": true,
