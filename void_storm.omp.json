@@ -96,24 +96,6 @@
           "template": "\uE235 {{ .Full }}"
         },
         {
-          "type": "julia",
-          "style": "plain",
-          "foreground": "p:terminal-magenta",
-          "template": "\uE624 {{ .Full }}"
-        },
-        {
-          "type": "ruby",
-          "style": "plain",
-          "foreground": "p:terminal-red",
-          "template": "\uE791 {{ .Full }}"
-        },
-        {
-          "type": "go",
-          "style": "plain",
-          "foreground": "p:light-sky-blue",
-          "template": "\uFCD1 {{ .Full }}"
-        },
-        {
           "type": "bun",
           "style": "plain",
           "foreground": "p:terminal-yellow",
