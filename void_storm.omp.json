@@ -24,6 +24,12 @@
       "alignment": "left",
       "segments": [
         {
+          "type": "text",
+          "style": "plain",
+          "foreground": "#6c7086",
+          "template": "╭─ "
+        },
+        {
           "type": "session",
           "style": "plain",
           "foreground": "#E07B4F",
@@ -136,7 +142,7 @@
         {
           "foreground": "#6c7086",
           "style": "plain",
-          "template": "▶",
+          "template": "╰─❯",
           "type": "text"
         }
       ],
