@@ -4,8 +4,6 @@ A dark, modern Oh My Posh theme inspired by Tokyo Night Storm.
 
 ## Preview
 
-![Void Storm Theme](preview.png)
-
 **Prompt structure:**
 ```
 ╭─ Samuel ➜ claude-setup ⚡ (main)                    node v20.0.0  18GB/31GB  18:10:40
