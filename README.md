@@ -19,11 +19,25 @@ Add to your PowerShell profile (`$PROFILE`):
 
 ```powershell
 oh-my-posh init pwsh --config 'https://raw.githubusercontent.com/Samuell1/void-storm-theme/master/void_storm.omp.json' | Invoke-Expression
-```
 
-Optional - disable yellow command highlighting:
-```powershell
-Set-PSReadLineOption -Colors @{ Command = 'White' }
+# Optional keybindings for autocomplete
+Set-PSReadLineKeyHandler -Chord "Tab" -Function AcceptSuggestion
+Set-PSReadLineKeyHandler -Chord "RightArrow" -Function ForwardWord
+
+# Optional - consistent gray colors for typing
+Set-PSReadLineOption -Colors @{
+    Command = '#9399b2'
+    Parameter = '#9399b2'
+    String = '#9399b2'
+    Member = '#9399b2'
+    Type = '#9399b2'
+    Variable = '#9399b2'
+    Number = '#9399b2'
+    Keyword = '#9399b2'
+    Operator = '#9399b2'
+    Default = '#9399b2'
+    InlinePrediction = '#45475a'
+}
 ```
 
 Then reload:
