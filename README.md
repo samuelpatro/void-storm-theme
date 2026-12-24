@@ -26,7 +26,7 @@ A dark, modern Oh My Posh theme inspired by Tokyo Night Storm.
 Add to your PowerShell profile (`$PROFILE`):
 
 ```powershell
-oh-my-posh init pwsh --config 'https://raw.githubusercontent.com/Samuell1/void-storm-theme/master/void_storm.omp.json' | Invoke-Expression
+oh-my-posh init pwsh --config 'https://raw.githubusercontent.com/samuelpatro/void-storm-theme/master/void_storm.omp.json' | Invoke-Expression
 
 # Optional keybindings for autocomplete
 Set-PSReadLineKeyHandler -Chord "Tab" -Function AcceptSuggestion
